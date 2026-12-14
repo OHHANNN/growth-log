@@ -14,7 +14,7 @@
     if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
     var q = new URLSearchParams(location.search).get('lang');
     if (q === 'en' || q === 'zh') l = q === 'en' ? 'en' : 'zh-Hant';
-    if (!l) l = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh-Hant' : 'en';
+    if (l !== 'en') l = 'zh-Hant'; // Traditional Chinese unless English was picked
     d.dataset.theme = t; d.lang = l;
   })();
 </script>
@@ -50,7 +50,7 @@
         <li><a href="#woworld" data-target="woworld" style="--c: var(--woworld)"><span class="t"><i></i><span class="zh">窩窩科技行銷</span><span class="en">WOWORLD</span></span><span class="r">2022.03 – 2025.03</span><span class="o zh">網頁前端工程師</span><span class="o en">Web frontend engineer</span></a></li>
       </ol>
     </nav>
-    <p class="side-foot">v0.0.1</p>
+    <p class="side-foot">v0.0.2</p>
   </aside>
 
   <div class="content">
