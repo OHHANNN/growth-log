@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>林宏瀚 Han — 前端工程師 / Frontend engineer</title>
+<meta name="description" content="林宏瀚，前端工程師，4 年以上網頁與行動 App 開發經驗。經歷：窩窩科技行銷、天昕科技（ASUS GearLink），個人作品 Talkomo。">
+<meta name="color-scheme" content="light dark">
+<script>
+  // set theme and language before first paint, so there is no flash
+  (function () {
+    var d = document.documentElement, t = null, l = null;
+    try { t = localStorage.getItem('theme'); l = localStorage.getItem('lang'); } catch (e) {}
+    if (!t) t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'zh') l = q === 'en' ? 'en' : 'zh-Hant';
+    if (!l) l = (navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh-Hant' : 'en';
+    d.dataset.theme = t; d.lang = l;
+  })();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css?v=14">
+</head>
+<body>
+<a class="skip" href="#main"><span class="zh">跳到內容</span><span class="en">Skip to content</span></a>
+
+<div class="layout">
+
+  <aside class="side" aria-label="Contents">
+    <div class="side-head">
+      <div class="who"><strong>林宏瀚 Han</strong><span class="zh">前端工程師</span><span class="en">Frontend engineer</span></div>
+      <div class="controls">
+        <div class="lang" role="group" aria-label="Language">
+          <button type="button" data-lang="zh-Hant" aria-pressed="true">中文</button>
+          <button type="button" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="theme" aria-label="切換成深色模式" aria-pressed="false">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        </button>
+      </div>
+    </div>
+    <nav>
+      <ol class="toc">
+        <li><a href="#top" data-target="top"><span class="t"><i></i><span class="zh">關於我</span><span class="en">About me</span></span><span class="r">2022.03 – <span class="zh">現在</span><span class="en">now</span></span></a></li>
+        <li><a href="#talkomo" data-target="talkomo" style="--c: var(--talkomo)"><span class="t"><i></i>Talkomo</span><span class="r">2026.08 – <span class="zh">現在</span><span class="en">now</span></span><span class="o zh">個人作品</span><span class="o en">Personal project</span></a></li>
+        <li><a href="#tianxin" data-target="tianxin" style="--c: var(--tianxin)"><span class="t"><i></i><span class="zh">天昕科技</span><span class="en">Tianxin</span></span><span class="r">2025.04 – 2026.09</span><span class="o zh">前端工程師</span><span class="o en">Frontend engineer</span></a></li>
+        <li><a href="#woworld" data-target="woworld" style="--c: var(--woworld)"><span class="t"><i></i><span class="zh">窩窩科技行銷</span><span class="en">WOWORLD</span></span><span class="r">2022.03 – 2025.03</span><span class="o zh">網頁前端工程師</span><span class="o en">Web frontend engineer</span></a></li>
+      </ol>
+    </nav>
+    <p class="side-foot">v0.0.1</p>
+  </aside>
+
+  <div class="content">
+
+    <header class="hero" id="top">
+      <h1>林宏瀚 <span class="latin">Han</span></h1>
+      <p class="role"><span class="zh">前端工程師，4 年以上網頁與行動 App 開發經驗</span><span class="en">Frontend engineer, 4+ years building web and mobile apps</span></p>
+      <p class="motto"><span class="zh">「一個工程師，一邊學習一邊實作是必然的。」</span><span class="en">"For an engineer, learning while building is a given."</span></p>
+
+      <div class="about">
+        <div class="intro">
+          <p class="zh">一開始是因為對用 HTML、CSS、JavaScript 做出網頁很感興趣，我選擇成為前端工程師，擅長 React、TypeScript、React Native 與 Vue.js。</p>
+          <p class="en">I became a frontend engineer because I got hooked on building web pages with HTML, CSS and JavaScript. I work mainly in React, TypeScript, React Native and Vue.js.</p>
+          <p class="zh">在窩窩科技，我負責企業內部系統與客戶端應用，參與 Vue + Quasar 專案，並優化網站效能與 SEO。之後在天昕科技參與電競周邊的軟體開發，重心從 Vue 轉向 React 與 React Native：在 Web 端用 WebHID 讓瀏覽器直接控制遊戲手把，在 App 端用藍牙串接無線耳機，熟悉了前端和硬體之間的溝通。</p>
+          <p class="en">At WOWORLD I built internal systems and client applications, worked on Vue + Quasar projects, and improved site performance and SEO. At Tianxin I moved from Vue to React and React Native on software for gaming peripherals: WebHID lets the browser control gamepads directly, and Bluetooth connects the app to wireless headsets. That taught me how frontend and hardware talk to each other.</p>
+          <p class="zh">我能站在對方的角度思考，善於溝通、解決問題；喜歡挑戰新的前端技術，也享受邊學邊做的過程。</p>
+          <p class="en">I try to see things from the other person's side, communicate clearly and solve problems. I like taking on new frontend technology and enjoy learning by building.</p>
+        </div>
+        <dl class="profile">
+          <div><dt><span class="zh">學歷</span><span class="en">Education</span></dt><dd><span class="zh">銘傳大學 數位媒體設計學系</span><span class="en">Ming Chuan University, Digital Media Design</span><small>2017 – 2021</small></dd></div>
+          <div><dt><span class="zh">地點</span><span class="en">Location</span></dt><dd><span class="zh">台北市</span><span class="en">Taipei</span></dd></div>
+          <div><dt><span class="zh">語言</span><span class="en">Languages</span></dt><dd><span class="zh">中文（精通）、英文（略懂）、粵語（略懂）</span><span class="en">Mandarin (fluent), English (basic), Cantonese (basic)</span></dd></div>
+          <div><dt><span class="zh">專長</span><span class="en">Skills</span></dt><dd class="skills"><span>React</span><span>TypeScript</span><span>React Native</span><span>Vue.js</span><span>JavaScript</span><span>SCSS</span><span>Vite</span></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:limhonghan854@gmail.com">limhonghan854@gmail.com</a></dd></div>
+        </dl>
+      </div>
+
+      <figure class="career" aria-labelledby="career-cap">
+        <div class="career-track">
+          <div class="career-row">
+            <a class="seg" href="#woworld" style="--c: var(--woworld); left: 3.33%; width: 61.67%"><span class="zh">窩窩科技行銷</span><span class="en">WOWORLD</span></a>
+            <a class="seg" href="#tianxin" style="--c: var(--tianxin); left: 65%; width: 30%"><span class="zh">天昕科技</span><span class="en">Tianxin</span></a>
+          </div>
+          <div class="career-row">
+            <a class="seg" href="#talkomo" style="--c: var(--talkomo); left: 91.67%; width: 8.33%"><span class="sr">Talkomo</span></a>
+          </div>
+          <ol class="years" aria-hidden="true"><li>2022</li><li>2023</li><li>2024</li><li>2025</li><li>2026</li></ol>
+        </div>
+        <figcaption id="career-cap">
+          <span class="zh">上排是正職，下排是個人作品 Talkomo（2026.08 起）。</span>
+          <span class="en">Top row: full-time roles. Bottom row: Talkomo, my own project (since 2026.08).</span>
+        </figcaption>
+      </figure>
+    </header>
+
+    <main class="timeline" id="main">
+      <div class="rail" aria-hidden="true"><div class="rail-fill"></div></div>
+
+      <!-- Talkomo -->
+      <article class="entry" id="talkomo" style="--c: var(--talkomo)">
+        <span class="node" aria-hidden="true"></span>
+        <p class="range"><time datetime="2026-08/2026-12">2026.08 – <span class="zh">現在</span><span class="en">now</span></time><span class="zh">個人作品，開發中</span><span class="en">Personal project, in progress</span></p>
+        <h2>Talkomo</h2>
+        <p class="org"><span class="zh">全通路對話式商務平台</span><span class="en">Omnichannel conversational commerce platform</span></p>
+        <ul class="points">
+          <li class="zh">從一個概念開始、個人從零開發，尚未正式上線：LINE、Messenger、Instagram、官網聊天室的訊息進同一個收件匣，疊上聊天流程、分眾廣播、AI 客服與 Shopify 訂單歸因。</li>
+          <li class="en">Built solo from an idea, not yet launched: LINE, Messenger, Instagram and website chat in one inbox, with chat flows, segmented broadcasts, an AI agent and Shopify order attribution.</li>
+          <li class="zh">後端 NestJS、Prisma、BullMQ，前端 React 19、Vite。</li>
+          <li class="en">NestJS, Prisma and BullMQ on the backend; React 19 and Vite on the frontend.</li>
+          <li class="zh">部署在 Render（API、背景 worker、Postgres、Redis）；Cloudflare R2 存放媒體、Cloudflare DNS 管理網域；Sentry 追蹤前後端錯誤。</li>
+          <li class="en">Deployed on Render (API, background worker, Postgres, Redis); media in Cloudflare R2 and the domain on Cloudflare DNS; front- and back-end errors tracked in Sentry.</li>
+          <li class="zh">AI 客服排在自動回應的最後一棒，沒把握就轉真人並附對話摘要。</li>
+          <li class="en">The AI agent runs last in the auto-reply chain and hands off to a person, with a summary, when it isn't sure.</li>
+        </ul>
+        <ul class="stack"><li>NestJS</li><li>Prisma</li><li>BullMQ</li><li>React 19</li><li>Vite</li><li>Claude API</li><li>Render</li><li>Cloudflare R2</li><li>Sentry</li></ul>
+        <ul class="work"><li><a href="https://talkomo.com"><span class="zh">Talkomo 網站</span><span class="en">Talkomo site</span></a></li></ul>
+      </article>
+
+      <!-- Tianxin -->
+      <article class="entry" id="tianxin" style="--c: var(--tianxin)">
+        <span class="node" aria-hidden="true"></span>
+        <p class="range"><time datetime="2025-04/2026-09">2025.04 – 2026.09</time><span class="zh">1 年 6 個月</span><span class="en">1 yr 6 mos</span></p>
+        <h2><span class="zh">前端工程師</span><span class="en">Frontend engineer</span></h2>
+        <p class="org"><span class="zh">天昕科技股份有限公司</span><span class="en">Tianxin Technology</span><span class="loc"><span class="zh">台北市松山區</span><span class="en">Songshan, Taipei</span></span></p>
+        <p class="summary zh">參與 ASUS GearLink 平台的裝置設定 Web App 與行動 App 開發，並在任職後期建置公司的地端 AI 分析服務。</p>
+        <p class="summary en">Worked on the device-settings web app and mobile app for the ASUS GearLink platform, and later built the company's on-prem AI analysis service.</p>
+
+        <section class="proj">
+          <h3><span class="zh">GearLink 電競周邊設定 Web App</span><span class="en">GearLink gaming-peripheral settings web app</span><small>2025.04 – 2026.07</small></h3>
+          <ul class="points">
+            <li class="zh">負責兩款遊戲手把的設定頁面開發與功能維護。</li>
+            <li class="en">Owned the settings pages for two gamepads, from development to maintenance.</li>
+            <li class="zh">以 WebHID 與裝置即時通訊：按鍵映射、扳機與搖桿校準、靈敏度曲線（D3）、燈效、震動與螢幕設定。</li>
+            <li class="en">Real-time device communication over WebHID: button mapping, trigger and stick calibration, sensitivity curves (D3), lighting, vibration and screen settings.</li>
+            <li class="zh">依團隊的 Context Provider 架構遷移模組，抽出共用的 HID 監聽 hook，減少重複的裝置讀寫。</li>
+            <li class="en">Migrated modules to the team's Context Provider architecture and extracted a shared HID listener hook, cutting duplicate device reads and writes.</li>
+          </ul>
+          <ul class="work">
+            <li><a href="https://gearlink.asus.com/"><span class="zh">GearLink 網頁版</span><span class="en">GearLink web</span></a></li>
+          </ul>
+        </section>
+
+        <section class="proj">
+          <h3><span class="zh">GearLink 周邊配套行動 App</span><span class="en">GearLink companion mobile app</span></h3>
+          <ul class="points">
+            <li class="zh">React Native 開發 iOS / Android App，以 react-native-ble-plx 串接藍牙低功耗（BLE）無線耳機。</li>
+            <li class="en">Built the iOS and Android app in React Native, connecting to wireless headsets over Bluetooth LE with react-native-ble-plx.</li>
+            <li class="zh">iOS 原生整合 ExternalAccessory / CoreBluetooth，偵測外接無線接收器。</li>
+            <li class="en">Native iOS integration with ExternalAccessory and CoreBluetooth to detect an external wireless receiver.</li>
+            <li class="zh">研究耳機的韌體更新流程（FOTA / USB HID），優化啟動畫面與動畫資源效能。</li>
+            <li class="en">Researched the headset firmware-update flow (FOTA / USB HID) and optimised splash-screen and animation assets.</li>
+          </ul>
+          <ul class="work">
+            <li><a href="https://apps.apple.com/tw/app/gear-link/id6756393605">App Store</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.asus.gearlink">Google Play</a></li>
+          </ul>
+        </section>
+
+        <section class="proj">
+          <h3><span class="zh">地端 AI 分析服務</span><span class="en">On-prem AI analysis service</span><small>2026.08</small></h3>
+          <ul class="points">
+            <li class="zh">在 128GB 的桌上型 AI 主機上建內部分析 API：agent 透過工具即時查資料，依角色產出報告，每一步留 trace。</li>
+            <li class="en">Built an internal analysis API on a 128 GB desktop AI machine: an agent fetches live data through tools and writes role-specific reports, with every step traced.</li>
+            <li class="zh">以實測選模型（gemma4:26b 10/10，gpt-oss:120b 5/10）；驗收題 34/34，150 人同時請求零失敗。</li>
+            <li class="en">Chose the model by measurement (gemma4:26b 10/10, gpt-oss:120b 5/10); 34/34 on acceptance, zero failures at 150 concurrent users.</li>
+            <li class="zh">接上 Confluence、Jira、Bitbucket 即時查詢、會議逐字稿與讀圖。</li>
+            <li class="en">Added live Confluence, Jira and Bitbucket lookup, meeting transcription and image reading.</li>
+          </ul>
+        </section>
+        <ul class="stack"><li>React</li><li>TypeScript</li><li>React Native</li><li>WebHID</li><li>BLE</li><li>D3.js</li><li>Mantine</li><li>TanStack Query</li><li>Turborepo</li><li>Vite</li><li>Python</li><li>Ollama</li></ul>
+      </article>
+
+      <!-- WOWORLD -->
+      <article class="entry" id="woworld" style="--c: var(--woworld)">
+        <span class="node" aria-hidden="true"></span>
+        <p class="range"><time datetime="2022-03/2025-03">2022.03 – 2025.03</time><span class="zh">3 年 1 個月</span><span class="en">3 yrs 1 mo</span></p>
+        <h2><span class="zh">網頁前端工程師</span><span class="en">Web frontend engineer</span></h2>
+        <p class="org"><span class="zh">窩窩科技行銷股份有限公司</span><span class="en">WOWORLD</span><span class="loc"><span class="zh">台北市內湖區</span><span class="en">Neihu, Taipei</span></span></p>
+        <p class="summary zh">從接案到開發公司網頁專案：與 PM、設計和後端合作，負責功能開發、除錯、UI/UX 優化與瀏覽器相容性。為證券、投顧等金融業客戶依設計稿切版，也開發公司自有的跨境電商平台。</p>
+        <p class="summary en">From client work to the company's own products, working with PMs, designers and backend engineers on features, debugging, UI/UX and cross-browser issues. Built pages from designs for securities and investment-advisory clients, and developed the company's cross-border e-commerce platform.</p>
+
+        <section class="proj">
+          <h3><span class="zh">金融業客戶網站切版</span><span class="en">Websites for financial-industry clients</span></h3>
+          <ul class="points">
+            <li class="zh">依設計稿切版，交付響應式頁面，桌機與手機共用一套版型。</li>
+            <li class="en">Turned designs into responsive pages, one layout serving desktop and mobile.</li>
+            <li class="zh">活動頁實作捲動進場動畫、SVG 線條與路徑動畫（GSAP）、輪播（Swiper）。</li>
+            <li class="en">Campaign pages with scroll-triggered entrances, SVG line and path animation (GSAP), and carousels (Swiper).</li>
+          </ul>
+          <ul class="work">
+            <li><a href="https://www.fbs.com.tw/Home/Index"><span class="zh">富邦綜合證券官網</span><span class="en">Fubon Securities website</span></a></li>
+            <li><a href="https://istockapp.cathaysec.com.tw/Marketing/loan/"><span class="zh">國泰綜合證券「股票貸款」</span><span class="en">Cathay Securities: stock-backed loans</span></a></li>
+            <li><a href="https://www.cathayconsult.com.tw/Page/event/2022/EO/index.html"><span class="zh">國泰投顧「歐洲機會基金」</span><span class="en">Cathay Consulting: European Opportunity Fund</span></a></li>
+            <li><a href="https://www.cathayconsult.com.tw/Page/event/2022/award/index.html"><span class="zh">國泰投顧「2022 得獎基金」</span><span class="en">Cathay Consulting: 2022 award-winning funds</span></a></li>
+          </ul>
+        </section>
+
+        <section class="proj">
+          <h3><span class="zh">Flashop 跨境電商平台</span><span class="en">Flashop cross-border e-commerce platform</span><small>2023.12 – 2025.03</small></h3>
+          <ul class="points">
+            <li class="zh">以 Vue 3、Quasar、Vite、Pinia 建立響應式前端，開發購物前台與管理後台。</li>
+            <li class="en">Built a responsive frontend with Vue 3, Quasar, Vite and Pinia, covering the storefront and the admin back office.</li>
+            <li class="zh">支援多國貨幣與支付方式，整合商品管理、訂單追蹤與用戶評價。</li>
+            <li class="en">Multiple currencies and payment methods, with product management, order tracking and reviews.</li>
+            <li class="zh">實作商品篩選、即時搜尋與多語系切換，並優化頁面載入速度。</li>
+            <li class="en">Product filtering, instant search and language switching, plus faster page loads.</li>
+          </ul>
+          <ul class="work">
+            <li><a href="https://www.flashop.me/"><span class="zh">Flashop 官網</span><span class="en">Flashop website</span></a></li>
+          </ul>
+          <p class="note"><span class="zh">目前線上的 Flashop 已經改版，前端不是我當時做的版本。</span><span class="en">The live Flashop has since been rebuilt; its current frontend is not the version I made.</span></p>
+        </section>
+        <ul class="stack"><li>Vue 3</li><li>Pinia</li><li>Quasar</li><li>Vite</li><li>JavaScript</li><li>jQuery</li><li>GSAP</li><li>Swiper</li><li>RWD</li></ul>
+      </article>
+    </main>
+    <p class="page-version" aria-hidden="true"></p>
+
+
+  </div>
+</div>
+
+<script src="assets/app.js?v=5"></script>
+</body>
+</html>
